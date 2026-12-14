@@ -126,3 +126,11 @@ The user may use shorthand:
 - **"when to use X?"** -- decision guidance with exam context
 - **"weak spots"** / **"what should I focus on?"** -- ranked by error rate, staleness and exam weight, from progress.md
 - **"exam tips for [topic]"** -- routes to distill mode; traps are L3 and appear in every explanation
+
+## Knowledge base
+
+`~/dev/personal/knowledge-base` explains how Domen's personal repos and services work together ([repo](https://github.com/domengabrovsek/knowledge-base), private).
+
+- Read its `repos/cloud-exam-prep.md` and `System map.md` before work that touches another repo, a deploy, shared data or secrets.
+- Follow its citations into the code before you rely on a fact.
+- Update its notes in the same session when a change here makes one wrong. Its `AGENTS.md` has the rules.
