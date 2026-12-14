@@ -133,4 +133,5 @@ The user may use shorthand:
 
 - Read its `repos/cloud-exam-prep.md` and `System map.md` before work that touches another repo, a deploy, shared data or secrets.
 - Follow its citations into the code before you rely on a fact.
-- Update its notes in the same session when a change here makes one wrong. Its `AGENTS.md` has the rules.
+- When a change here makes one of its notes wrong, fix the note there on a branch with its own pull request. Its `AGENTS.md` has the rules.
+- Skip this section when the folder does not exist, such as in CI or on the Pi hosts.
